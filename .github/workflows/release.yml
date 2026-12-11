@@ -44,7 +44,7 @@ jobs:
       # another branch it also appends the short commit hash, e.g. 0.2.0-alpha.1790300000+abc1234.
       - id: version
         name: Set Provider Version
-        uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+        uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
         with:
           set-env: PROVIDER_VERSION
         env:
@@ -114,7 +114,7 @@ jobs:
 
       - id: version
         name: Set Provider Version
-        uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+        uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
         with:
           set-env: PROVIDER_VERSION
         env:
@@ -206,7 +206,7 @@ jobs:
 
       - id: version
         name: Set Provider Version
-        uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+        uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
         with:
           set-env: PROVIDER_VERSION
         env:
@@ -253,7 +253,7 @@ jobs:
 
       - id: version
         name: Set Provider Version
-        uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+        uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
         with:
           set-env: PROVIDER_VERSION
         env:
@@ -325,7 +325,7 @@ jobs:
 
       - id: version
         name: Set Provider Version
-        uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+        uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
         with:
           set-env: PROVIDER_VERSION
         env:
@@ -360,7 +360,7 @@ jobs:
       #   .npmrc that setup-node writes, which npm reads only when the OIDC exchange fails. An empty or
       #   missing NPM_TOKEN does not affect trusted publishing. See docs/RELEASE_GUIDE.md.
       - name: Setup Node for npm publishing
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
           registry-url: "https://registry.npmjs.org"
@@ -431,7 +431,7 @@ jobs:
 
       - id: version
         name: Set Provider Version
-        uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+        uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
         with:
           set-env: PROVIDER_VERSION
         env:
@@ -458,7 +458,7 @@ jobs:
           language: nodejs
 
       - name: Setup Node for npm publishing
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
           registry-url: "https://registry.npmjs.org"
@@ -519,7 +519,7 @@ jobs:
 
       - id: version
         name: Set Provider Version
-        uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+        uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
         with:
           set-env: PROVIDER_VERSION
         env:
@@ -577,7 +577,7 @@ jobs:
 
       - id: version
         name: Set Provider Version
-        uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+        uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
         with:
           set-env: PROVIDER_VERSION
         env:
@@ -623,7 +623,7 @@ jobs:
 
       - id: version
         name: Set Provider Version
-        uses: pulumi/provider-version-action@c4f719182e607d0d8322f148f168d3372838e681 # v2.0.0
+        uses: pulumi/provider-version-action@5bc7d9ac0a3cb1c1459041f01e992984cd08399c # v2.1.0
         with:
           set-env: PROVIDER_VERSION
         env:
