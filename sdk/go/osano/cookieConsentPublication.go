@@ -95,6 +95,12 @@ func (CookieConsentPublicationState) ElementType() reflect.Type {
 	return reflect.TypeOf((*cookieConsentPublicationState)(nil)).Elem()
 }
 
+// CookieConsentPublicationExists checks whether an existing CookieConsentPublication resource with the given ID exists.
+func CookieConsentPublicationExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *CookieConsentPublicationState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("osano:index:CookieConsentPublication", id, state, "", opts...)
+}
+
 type cookieConsentPublicationArgs struct {
 	// A caller-managed desired-state token. Changing it queues a new publication. Changing keepUnclassifiedTattles, description, or webhookUrl also republishes; when no input changes, nothing is published.
 	ChangeToken string `pulumi:"changeToken"`

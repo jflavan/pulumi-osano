@@ -35,12 +35,14 @@ namespace Community.Pulumi.Osano
         /// Former name of unifiedConsentApiKey, read only when that key is unset.
         /// </summary>
         [Output("ucApiKey")]
+        [Obsolete(@"use unifiedConsentApiKey instead")]
         public Output<string?> UcApiKey { get; private set; } = null!;
 
         /// <summary>
         /// Former name of apiBaseUrl, read only when apiBaseUrl is unset.
         /// </summary>
         [Output("ucBaseUrl")]
+        [Obsolete(@"use apiBaseUrl instead")]
         public Output<string?> UcBaseUrl { get; private set; } = null!;
 
         /// <summary>
@@ -139,6 +141,7 @@ namespace Community.Pulumi.Osano
         /// Former name of apiBaseUrl, read only when apiBaseUrl is unset.
         /// </summary>
         [Input("ucBaseUrl")]
+        [Obsolete(@"use apiBaseUrl instead")]
         public Input<string>? UcBaseUrl { get; set; }
 
         [Input("unifiedConsentApiKey")]

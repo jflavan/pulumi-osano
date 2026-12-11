@@ -110,6 +110,12 @@ func (ConsentState) ElementType() reflect.Type {
 	return reflect.TypeOf((*consentState)(nil)).Elem()
 }
 
+// ConsentExists checks whether an existing Consent resource with the given ID exists.
+func ConsentExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *ConsentState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("osano:index:Consent", id, state, "", opts...)
+}
+
 type consentArgs struct {
 	// Consent actions referencing privacy protocols (target) within a configuration (vendor). Required unless origin is gpc.
 	Actions []ConsentAction `pulumi:"actions"`

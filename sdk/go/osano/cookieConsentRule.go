@@ -95,6 +95,12 @@ func (CookieConsentRuleState) ElementType() reflect.Type {
 	return reflect.TypeOf((*cookieConsentRuleState)(nil)).Elem()
 }
 
+// CookieConsentRuleExists checks whether an existing CookieConsentRule resource with the given ID exists.
+func CookieConsentRuleExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *CookieConsentRuleState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("osano:index:CookieConsentRule", id, state, "", opts...)
+}
+
 type cookieConsentRuleArgs struct {
 	// Classification: ANALYTICS, BLACKLISTED, ESSENTIAL, HIDDEN, MARKETING, PERSONALIZATION.
 	Classification string `pulumi:"classification"`

@@ -79,22 +79,20 @@ public final class ProviderArgs extends com.pulumi.resources.ResourceArgs {
     /**
      * Former name of unifiedConsentApiKey, read only when that key is unset.
      *
-     * @deprecated
-     * use unifiedConsentApiKey instead
+     * @deprecated use unifiedConsentApiKey instead
      *
      */
-    @Deprecated /* use unifiedConsentApiKey instead */
+    @Deprecated
     @Import(name="ucApiKey")
     private @Nullable Output<String> ucApiKey;
 
     /**
      * @return Former name of unifiedConsentApiKey, read only when that key is unset.
      *
-     * @deprecated
-     * use unifiedConsentApiKey instead
+     * @deprecated use unifiedConsentApiKey instead
      *
      */
-    @Deprecated /* use unifiedConsentApiKey instead */
+    @Deprecated
     public Optional<Output<String>> ucApiKey() {
         return Optional.ofNullable(this.ucApiKey);
     }
@@ -102,22 +100,20 @@ public final class ProviderArgs extends com.pulumi.resources.ResourceArgs {
     /**
      * Former name of apiBaseUrl, read only when apiBaseUrl is unset.
      *
-     * @deprecated
-     * use apiBaseUrl instead
+     * @deprecated use apiBaseUrl instead
      *
      */
-    @Deprecated /* use apiBaseUrl instead */
+    @Deprecated
     @Import(name="ucBaseUrl")
     private @Nullable Output<String> ucBaseUrl;
 
     /**
      * @return Former name of apiBaseUrl, read only when apiBaseUrl is unset.
      *
-     * @deprecated
-     * use apiBaseUrl instead
+     * @deprecated use apiBaseUrl instead
      *
      */
-    @Deprecated /* use apiBaseUrl instead */
+    @Deprecated
     public Optional<Output<String>> ucBaseUrl() {
         return Optional.ofNullable(this.ucBaseUrl);
     }
@@ -256,11 +252,10 @@ public final class ProviderArgs extends com.pulumi.resources.ResourceArgs {
          *
          * @return builder
          *
-         * @deprecated
-         * use unifiedConsentApiKey instead
+         * @deprecated use unifiedConsentApiKey instead
          *
          */
-        @Deprecated /* use unifiedConsentApiKey instead */
+        @Deprecated
         public Builder ucApiKey(@Nullable Output<String> ucApiKey) {
             $.ucApiKey = ucApiKey;
             return this;
@@ -271,11 +266,10 @@ public final class ProviderArgs extends com.pulumi.resources.ResourceArgs {
          *
          * @return builder
          *
-         * @deprecated
-         * use unifiedConsentApiKey instead
+         * @deprecated use unifiedConsentApiKey instead
          *
          */
-        @Deprecated /* use unifiedConsentApiKey instead */
+        @Deprecated
         public Builder ucApiKey(String ucApiKey) {
             return ucApiKey(Output.of(ucApiKey));
         }
@@ -285,11 +279,10 @@ public final class ProviderArgs extends com.pulumi.resources.ResourceArgs {
          *
          * @return builder
          *
-         * @deprecated
-         * use apiBaseUrl instead
+         * @deprecated use apiBaseUrl instead
          *
          */
-        @Deprecated /* use apiBaseUrl instead */
+        @Deprecated
         public Builder ucBaseUrl(@Nullable Output<String> ucBaseUrl) {
             $.ucBaseUrl = ucBaseUrl;
             return this;
@@ -300,11 +293,10 @@ public final class ProviderArgs extends com.pulumi.resources.ResourceArgs {
          *
          * @return builder
          *
-         * @deprecated
-         * use apiBaseUrl instead
+         * @deprecated use apiBaseUrl instead
          *
          */
-        @Deprecated /* use apiBaseUrl instead */
+        @Deprecated
         public Builder ucBaseUrl(String ucBaseUrl) {
             return ucBaseUrl(Output.of(ucBaseUrl));
         }
