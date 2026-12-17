@@ -95,6 +95,12 @@ func (CookieConsentConfigState) ElementType() reflect.Type {
 	return reflect.TypeOf((*cookieConsentConfigState)(nil)).Elem()
 }
 
+// CookieConsentConfigExists checks whether an existing CookieConsentConfig resource with the given ID exists.
+func CookieConsentConfigExists(ctx *pulumi.Context,
+	id pulumi.StringInput, state *CookieConsentConfigState, opts ...pulumi.ResourceOption) pulumi.BoolOutput {
+	return ctx.ExistsResource("osano:index:CookieConsentConfig", id, state, "", opts...)
+}
+
 type cookieConsentConfigArgs struct {
 	// CMP configuration object. At minimum, must include storagePolicyHref.
 	Configuration map[string]interface{} `pulumi:"configuration"`

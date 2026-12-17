@@ -76,6 +76,7 @@ namespace Community.Pulumi.Osano
         /// <summary>
         /// Former name of unifiedConsentApiKey, read only when that key is unset.
         /// </summary>
+        [Obsolete(@"use unifiedConsentApiKey instead")]
         public static string? UcApiKey
         {
             get => _ucApiKey.Get();
@@ -86,6 +87,7 @@ namespace Community.Pulumi.Osano
         /// <summary>
         /// Former name of apiBaseUrl, read only when apiBaseUrl is unset.
         /// </summary>
+        [Obsolete(@"use apiBaseUrl instead")]
         public static string? UcBaseUrl
         {
             get => _ucBaseUrl.Get();

@@ -61,11 +61,10 @@ public class Provider extends com.pulumi.resources.ProviderResource {
     /**
      * Former name of unifiedConsentApiKey, read only when that key is unset.
      *
-     * @deprecated
-     * use unifiedConsentApiKey instead
+     * @deprecated use unifiedConsentApiKey instead
      *
      */
-    @Deprecated /* use unifiedConsentApiKey instead */
+    @Deprecated
     @Export(name="ucApiKey", refs={String.class}, tree="[0]")
     private Output</* @Nullable */ String> ucApiKey;
 
@@ -79,11 +78,10 @@ public class Provider extends com.pulumi.resources.ProviderResource {
     /**
      * Former name of apiBaseUrl, read only when apiBaseUrl is unset.
      *
-     * @deprecated
-     * use apiBaseUrl instead
+     * @deprecated use apiBaseUrl instead
      *
      */
-    @Deprecated /* use apiBaseUrl instead */
+    @Deprecated
     @Export(name="ucBaseUrl", refs={String.class}, tree="[0]")
     private Output</* @Nullable */ String> ucBaseUrl;
 

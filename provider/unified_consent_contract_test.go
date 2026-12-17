@@ -277,7 +277,7 @@ func TestSubjectProfileAndSessionFunctions(t *testing.T) {
 		}
 		assertBool(t, resp.Return, "exists", true)
 		email := resp.Return.Get("email")
-		if !email.Secret() || email.AsString() != "person@example.com" {
+		if !email.IsSecret() || email.AsString() != "person@example.com" {
 			t.Fatalf("expected a secret email, got %#v", email)
 		}
 	})
@@ -307,7 +307,7 @@ func TestSubjectProfileAndSessionFunctions(t *testing.T) {
 		}
 		assertBool(t, resp.Return, "exists", true)
 		assertString(t, resp.Return, "verifiedId", "verified-1")
-		if profile := resp.Return.Get("profile"); !profile.Secret() {
+		if profile := resp.Return.Get("profile"); !profile.IsSecret() {
 			t.Fatalf("expected a secret profile, got %#v", profile)
 		}
 	})
